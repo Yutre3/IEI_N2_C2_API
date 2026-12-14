@@ -1,0 +1,2 @@
+requests==2.34.2
+prettytable==3.19.0
